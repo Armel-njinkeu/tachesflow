@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de tâches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="vue" id="accueil">
+        <h1>MON GESTIONNAIRE DE TACHES</h1>
+        <h3>Veuillez sélectionner l'opération à effectuer dans la liste suivante</h3>
+        <button id="btn-ajouter">➕ AJOUTER UNE TÂCHE</button>
+        <button id="btn-afficher">📋 VOIR TOUTES LES TÂCHES</button>
+    </div>
+
+    
+    <div id="formulaire-ajout" class="vue" style="display: none;">
+        <h2>Ajouter une nouvelle tâche</h2>
+        <form id="form-todo">
+            <input type="text" id="input-tache" placeholder="Description de la tâche..." autocomplete="off" />
+            <button type="submit">AJOUTER</button>
+        </form>
+        <button id="btn-retour-accueil">Retour à l'accueil</button>
+    </div>
+    <div id="liste-taches" class="vue" style="display: none;">
+    <h2>Toutes les tâches</h2>
+    <div class="filtres">
+            <button class="btn-filtre actif" data-filtre="toutes">📋 Toutes</button>
+            <button class="btn-filtre" data-filtre="en-cours">⏳ En cours</button>
+            <button class="btn-filtre" data-filtre="terminees">✅ Terminées</button>
+    </div>
+         <ul id="liste-ul"></ul>
+         <p id="aucune-tache">Aucune tâche pour le moment</p>
+         <button id="btn-retour-accueil2">Retour à l'accueil</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
