@@ -138,6 +138,7 @@ document.getElementById('liste-ul').addEventListener('change',function(e){
         }
     }
 });
+
 document.getElementById('liste-ul').addEventListener('click',function(e){
     if(e.target.classList.contains('btn-supprimer')){
         const li =e.target.closest('li');
@@ -147,7 +148,9 @@ document.getElementById('liste-ul').addEventListener('click',function(e){
          afficherListe();
     }
 });
+
 // modification  de la taches
+
 document.getElementById('liste-ul').addEventListener('click',function(e){
     if(e.target.classList.contains('btn-modifier')){
         const li =e.target.closest('li');
@@ -160,6 +163,8 @@ document.getElementById('liste-ul').addEventListener('click',function(e){
         input.className= 'edit-input';
         spanTexte.replaceWith(input);
         input.focus();
+
+
         //sauvegarde de modification
 
         function sauvegardeModification(){

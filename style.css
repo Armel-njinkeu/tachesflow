@@ -1,91 +1,90 @@
-    /* === STYLES GÉNÉRAUX === */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+/* === STYLES GÉNÉRAUX === */
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f0f2f5;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px;
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     min-height: 100vh;
+     padding: 20px;
         }
 
         /* === CARTE COMMUNE === */
-        .vue {
-            background: white;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-            padding: 40px 30px;
-            text-align: center;
-            max-width: 500px;
-            width: 100%;
-            margin: 0 auto;
-        }
+.vue {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    padding: 40px 30px;
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+}
 
-        h1 {
-            font-size: 1.8rem;
-            color: #2c3e50;
-            margin-bottom: 15px;
-        }
-
-        h2 {
-            font-size: 1.5rem;
-            color: #2c3e50;
-            margin-bottom: 15px;
-        }
-
-        h3 {
-            font-size: 1rem;
-            color: #555;
-            margin-bottom: 25px;
-            font-weight: normal;
-        }
+h1 {
+     font-size: 1.8rem;
+     color: #2c3e50;
+     margin-bottom: 15px;
+ } h2 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+ }            h3 {
+    font-size: 1rem;
+     color: #555;
+     margin-bottom: 25px;
+    font-weight: normal;
+}
 
         /* === BOUTONS === */
-        button {
-            padding: 14px 20px;
-            font-size: 1rem;
-            border: none;
-            border-radius: 50px;
-            cursor: pointer;
-            font-weight: 600;
-            transition: background 0.3s, transform 0.2s;
-            display: block;
-            width: 100%;
-            margin-bottom: 12px;
-        }
+button {
+    padding: 14px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.2s;
+    display: block;
+     width: 100%;
+     margin-bottom: 12px;
+}
 
-        button:hover {
-            transform: scale(1.02);
-        }
+ button:hover {
+    transform: scale(1.02);
+ }
 
-        /* Boutons de l'accueil */
-        #btn-ajouter {
-            background-color: #4f6ef7;
-            color: white;
-        }
-        #btn-ajouter:hover {
-            background-color: #3b54e0;
-        }
+ /* Boutons de l'accueil */
+#btn-ajouter {
+     background-color: #4f6ef7;
+     color: white;
+ }
+ #btn-ajouter:hover {
+    background-color: #3b54e0;
+ }
 
-        #btn-afficher {
-            background-color: #ecf0f1;
-            color: #2c3e50;
-        }
-        #btn-afficher:hover {
-            background-color: #d5dbdb;
-        }
+ #btn-afficher {
 
-        /* Boutons retour */
+    background-color: #ecf0f1;
+    color: #2c3e50;
+
+  }
+ #btn-afficher:hover {
+    background-color: #d5dbdb;
+
+ }
+
+ /* Boutons retour */
  #btn-retour-accueil,
  #btn-retour-accueil2 {
-            background: none;
-         padding: 8px 18px;
+     background: none;
+    padding: 8px 18px;
     border: 2px solid #e0e5ec;
     border-radius: 50px;
     background: rgb(21, 20, 20);
@@ -98,62 +97,64 @@
 }
         
 
-        #btn-retour-accueil:hover,
-        #btn-retour-accueil2:hover {
+#btn-retour-accueil:hover,
+#btn-retour-accueil2:hover {
             color: #3b54e0;
-        }
+}
 
         /* Formulaire */
-        #form-todo input {
-            width: 100%;
-            padding: 14px 18px;
-            border: 2px solid #e0e5ec;
-            border-radius: 50px;
-            font-size: 1rem;
-            outline: none;
-            margin-bottom: 15px;
-            transition: border-color 0.3s;
-        }
-        #form-todo input:focus {
-            border-color: #4f6ef7;
-        }
+#form-todo input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #e0e5ec;
+    border-radius: 50px;
+    font-size: 1rem;
+    outline: none;
+    margin-bottom: 15px;
+    transition: border-color 0.3s;
+}
+#form-todo input:focus {
 
-        #form-todo button[type="submit"] {
-            background-color: #4f6ef7;
-            color: white;
-        }
-        #form-todo button[type="submit"]:hover {
-            background-color: #3b54e0;
-        }
+    border-color: #4f6ef7;
+}
+
+#form-todo button[type="submit"] {
+     background-color: #4f6ef7;
+     color: white;
+}
+#form-todo button[type="submit"]:hover {
+            
+    background-color: #3b54e0;
+}
 
         /* Liste des tâches */
-        #liste-ul {
-            list-style: none;
-            padding: 0;
-            text-align: left;
-            margin-bottom: 20px;
-        }
+#liste-ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 20px;
+}
 
-        #liste-ul li {
-            background: #f8f9fb;
-            padding: 12px 16px;
-            border-radius: 12px;
-            margin-bottom: 8px;
-            font-size: 0.95rem;
-            color: #2c3e50;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        #liste-ul li:hover {
-            background: #eef1f7;
-        }
+#liste-ul li {
+    background: #f8f9fb;
+    padding: 12px 16px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #2c3e50;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+ }
+#liste-ul li:hover {
+    background: #eef1f7;
+}
 
-        #aucune-tache {
-            color: #95a5a6;
-            font-style: italic;
-            display: none; /* sera affiché via JavaScript si besoin */
-        }
+#aucune-tache {
+    color: #95a5a6;
+    font-style: italic;
+    display: none; /* sera affiché via JavaScript si besoin */
+}
 .todo-item{
     display: flex;
     align-items: center;
