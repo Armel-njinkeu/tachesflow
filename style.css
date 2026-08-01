@@ -318,3 +318,4 @@
     color: white;
     border-color: #4f6ef7;
 }
+@media(orientation : portrait){}
